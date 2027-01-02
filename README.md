@@ -1,6 +1,6 @@
 # Publicador de videos
 
-Página web de Publicador de videos, una aplicación de uso personal para subir y programar videos en los canales de YouTube de su propietario.
+Página web de Publicador de videos, una aplicación de uso personal para subir y programar videos en los canales de YouTube, las páginas de Facebook y las cuentas de Instagram de su propietario.
 
 ## Páginas
 
@@ -10,4 +10,4 @@ Página web de Publicador de videos, una aplicación de uso personal para subir 
 
 Este repositorio solo contiene la página web. No guarda contraseñas, llaves ni permisos de acceso.
 
-Esta aplicación no pertenece a Google ni a YouTube, y no cuenta con su patrocinio.
+Esta aplicación no pertenece a Google, YouTube ni Meta, y no cuenta con su patrocinio.
